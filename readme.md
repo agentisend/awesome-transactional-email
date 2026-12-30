@@ -29,6 +29,7 @@ This list is maintained by AgentiSend, which is listed under Email APIs. Every o
 - [Brevo](https://www.brevo.com/products/transactional-email/) - Marketing platform with a transactional email API and SMTP relay.
 - [Cloudflare Email Service](https://developers.cloudflare.com/email-service/) - Sending and routing email from Cloudflare Workers.
 - [Elastic Email](https://elasticemail.com) - Email API and marketing platform.
+- [İletops](https://iletops.com/en) - Transactional email API and SMTP service hosted in Türkiye, with pricing in Turkish lira.
 - [Loops](https://loops.so) - Email platform for SaaS with marketing and transactional sending, priced by contacts.
 - [Mailgun](https://www.mailgun.com) - Email API and SMTP service with inbound routing and email validation.
 - [MailerSend](https://www.mailersend.com) - Transactional email API and SMTP with a template builder and inbound routing.
